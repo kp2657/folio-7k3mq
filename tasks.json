@@ -25,128 +25,177 @@
       "owner": "Unassigned",
       "status": "In progress",
       "waitingOn": [
+        "lead-pi",
         "lead-coordinator",
         "lead-claire"
       ],
       "due": "2026-12-31",
       "deadline": "December 2026",
-      "nextAction": "Finalize the co-lead arrangement with Claire",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": ""
+      "nextAction": "Settle the lead and co-lead arrangement",
+      "lastResponse": "20 Dec 2026",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Sandra approved herself as lead. Everything else in this block is still open, and the co-PI offers are held behind it."
+    },
+    {
+      "id": "lead-pi",
+      "title": "Name the PI on the application",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before submission",
+      "nextAction": "Agree who is named as PI",
+      "lastResponse": "20 Dec 2026",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Sylvain suggested Sandra as PI with Yentli as co-PI. Yentli cannot be PI: she is a student and is moving to Lilly. The PI must sit at an ESRF Member or Associate institution, and an ESRF scientist can be an investigator but never the PI.",
+      "showNext": true
     },
     {
       "id": "lead-coordinator",
-      "title": "Finalize Sandra's co-lead arrangement with Claire",
+      "title": "Get Sandra's decision on Claire as co-lead",
       "owner": "Sandra",
-      "status": "Confirmed",
-      "waitingOn": [
-        "lead-claire"
-      ],
+      "status": "Awaiting response",
+      "waitingOn": [],
       "due": "2026-12-31",
       "deadline": "December 2026",
-      "nextAction": "Finalize the co-lead arrangement with Claire",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Sandra confirmed she is willing to coordinate and serve as co-PI."
+      "nextAction": "Get an answer on the co-lead arrangement",
+      "lastResponse": "Approved herself as lead. Silent on Claire.",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Yentli sent a follow-up on 19 Dec and has had no reply on this part. If Sandra stays silent, Yentli will send the co-PI offers anyway."
     },
     {
       "id": "lead-claire",
       "title": "Get Claire's direct confirmation as co-lead",
       "owner": "Claire",
       "status": "Proposed",
-      "waitingOn": [],
+      "waitingOn": [
+        "lead-coordinator"
+      ],
       "due": "2026-12-31",
       "deadline": "December 2026",
       "nextAction": "Get direct confirmation from Claire",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Proposed co-lead. Yentli reported Claire's interest. Claire has not confirmed directly."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Proposed co-lead. Yentli reported Claire's interest. Sandra has not approved the arrangement and Claire has not confirmed directly. Claire holds the King's brain bank collection."
     },
     {
       "id": "copi-confirm",
       "title": "Confirm co-PI participation",
       "owner": "Unassigned",
-      "status": "Awaiting response",
+      "status": "Blocked",
       "waitingOn": [
+        "lead-coordinator",
         "copi-models",
         "copi-jeroen",
-        "copi-stable-designation",
-        "copi-stable-metals",
+        "copi-steven",
+        "copi-shiva",
         "copi-montserrat",
-        "copi-esrf-advisor"
+        "copi-esrf-advisor",
+        "copi-roles"
       ],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Get each person's acceptance in writing",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Do not mark a proposed co-PI as confirmed because Yentli nominated them. Confirmed means the person accepted the role."
+      "nextAction": "Send the co-PI offers",
+      "lastResponse": "20 Dec 2026",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "The form has six PI slots. The offers are held until Sandra approves the leadership arrangement. Do not mark a proposed co-PI as confirmed because Yentli nominated them. Confirmed means the person accepted the role."
     },
     {
       "id": "copi-models",
-      "title": "Confirm Magdalini's model commitments",
+      "title": "Send Magdalini the co-PI offer",
       "owner": "Magdalini",
       "status": "Interested",
-      "waitingOn": [],
+      "waitingOn": [
+        "lead-coordinator"
+      ],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Confirm the model commitments",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Scientific participation is established. The model commitments are not confirmed."
+      "nextAction": "Send the offer once the leadership question is settled",
+      "lastResponse": "Said she would do whatever is needed.",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Willing. The offer itself has not gone out. Her seeded models are the likely backbone for the first aims."
     },
     {
       "id": "copi-jeroen",
-      "title": "Confirm Jeroen's acceptance and organoid contribution",
+      "title": "Send Jeroen the co-PI offer",
       "owner": "Jeroen",
-      "status": "Awaiting response",
+      "status": "Interested",
+      "waitingOn": [
+        "lead-coordinator"
+      ],
+      "due": "2027-01-18",
+      "deadline": "Before submission",
+      "nextAction": "Send the offer once the leadership question is settled",
+      "lastResponse": "Said he would do whatever is needed.",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Willing. The offer itself has not gone out. He brings the C9 organoids and the physician-assisted-death donor route."
+    },
+    {
+      "id": "copi-steven",
+      "title": "Meet Steven about a co-PI role",
+      "owner": "Yentli",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": "2026-12-31",
+      "deadline": "As soon as possible",
+      "nextAction": "Arrange the meeting",
+      "lastResponse": "Not recorded",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Proposed co-PI. He holds the repeat RNA and dipeptide repeat side, which is most of aim 2.",
+      "showNext": true
+    },
+    {
+      "id": "copi-shiva",
+      "title": "Approach Shiva about a co-PI role",
+      "owner": "Yentli",
+      "status": "Proposed",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Confirm acceptance and the organoid contribution",
+      "nextAction": "Make the approach",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Jeroen Pasterkamp. A co-PI invitation was sent. No acceptance is on record."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Proposed co-PI, to make up a team of six.",
+      "showNext": true
     },
     {
       "id": "copi-stable-designation",
-      "title": "Ask Sylvain whether he also wants a co-PI designation",
+      "title": "Name Sylvain as a stable beamline user",
       "owner": "Sylvain",
-      "status": "Interested",
+      "status": "Confirmed",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Clarify whether a co-PI designation is also wanted",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Sylvain said he would rather take part as a stable user."
+      "nextAction": "Record him as a stable user on the ID16A request",
+      "lastResponse": "Declined the co-PI designation.",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "He turned down co-PI and asked to be a heavy beamline user instead. That question is now answered and should not be reopened."
     },
     {
       "id": "copi-stable-metals",
-      "title": "Define Richard's metal-dyshomeostasis experiments",
+      "title": "Name Richard as a stable beamline user",
       "owner": "Richard",
-      "status": "Interested",
+      "status": "Confirmed",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Define the metal-dyshomeostasis experiments",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Richard said he would rather take part as a stable user."
+      "nextAction": "Record him as a stable user and name him on the ID21 request",
+      "lastResponse": "Declined the co-PI designation.",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "He turned down co-PI and asked to be a heavy beamline user instead. No one else on the team runs ID21, so he is the closest thing to that expertise."
     },
     {
       "id": "copi-montserrat",
-      "title": "Clarify Montserrat's formal place in the consortium",
+      "title": "Confirm Montserrat's wet lab offer and her designation",
       "owner": "Montserrat",
       "status": "Interested",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Clarify her formal consortium designation",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Offered advisory and infrastructure support. An ESRF scientist can be an investigator but not the PI."
+      "nextAction": "Confirm the arrangement in writing",
+      "lastResponse": "20 Dec 2026",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "She can lend wet lab space for sample preparation but will not request beamtime herself. An ESRF scientist can be an investigator but not the PI."
     },
     {
       "id": "copi-esrf-advisor",
@@ -156,25 +205,24 @@
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Confirm the remaining application requirements",
+      "nextAction": "Confirm the remaining requirements",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Joanne Mc Carthy is the ESRF institutional advisor."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Administrative advisor rather than a scientific member."
     },
     {
-      "id": "copi-portal",
-      "title": "Get every co-PI registered in the ESRF User Portal",
+      "id": "copi-roles",
+      "title": "Collect each member's role preference by email",
       "owner": "Unassigned",
       "status": "Not started",
-      "waitingOn": [
-        "copi-confirm"
-      ],
+      "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Send each confirmed co-PI the User Portal registration link",
+      "nextAction": "Ask every member whether they want to be a stable or an occasional user",
       "lastResponse": "Not recorded",
-      "source": "ESRF proposal submission guide, esrf.fr",
-      "note": "ESRF cannot list a co-investigator on the proposal unless that person has a User Portal account."
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Hub leadership, the core writing group, stable users and occasional users all still have to be assigned.",
+      "showNext": true
     },
     {
       "id": "aims-goals",
@@ -193,8 +241,8 @@
       "deadline": "18 Dec 2026",
       "nextAction": "Get the writing group's agreement on the three-year Specific Aims",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Past due. Completion is not verified. The priorities below are agreed. The exact three-aim structure is not formally approved."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Past due. Completion is not verified. The date was set around the liaison's exam schedule. The priorities below are agreed. The exact three-aim structure is not formally approved."
     },
     {
       "id": "aim-tdp43",
@@ -206,8 +254,8 @@
       "deadline": "No date",
       "nextAction": "Define the quantitative measurements and controls",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed primary priority.",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Agreed primary priority. Heat stress and oxidative stress models are to be left out: Benjamin advised that they do not reproduce TDP-43 pathology, which makes the June HEK heat-shock system a pilot rather than the backbone.",
       "showNext": true
     },
     {
@@ -220,8 +268,8 @@
       "deadline": "No date",
       "nextAction": "Specify the detection methods and models",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed primary priority.",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Agreed primary priority. The obstacle is that telling the species apart needs permeabilisation, which competes with metal mapping in the same specimen.",
       "showNext": true
     },
     {
@@ -234,7 +282,7 @@
       "deadline": "No date",
       "nextAction": "Narrow to feasible experiments",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
       "note": "Agreed broader objective.",
       "showNext": true
     },
@@ -248,8 +296,8 @@
       "deadline": "No date",
       "nextAction": "Identify sample sources and preservation requirements",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed approach.",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Agreed approach, and agreed on 9 Dec to run in parallel from the first scheduling period rather than at the end. Protocols are optimised on abundant material first so scarce human samples are not spent establishing methods.",
       "showNext": true
     },
     {
@@ -262,7 +310,7 @@
       "deadline": "No date",
       "nextAction": "Decide whether to include it as an exploratory work package",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
       "note": "Proposed by Richard and Sylvain.",
       "showNext": true
     },
@@ -276,8 +324,8 @@
       "deadline": "No date",
       "nextAction": "Decide whether to include it",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Secondary possibility.",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Kept as a secondary arm at Sandra's suggestion. SCA3 and Machado-Joseph, alongside her submitted SCA37 work on iron in RNA repeat aggregates.",
       "showNext": true
     },
     {
@@ -293,8 +341,21 @@
       "deadline": "18 Dec to 18 Jan",
       "nextAction": "Draft the proposal",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": ""
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Thirty A4 pages maximum, Times New Roman 12 point or larger, plus up to twenty pages of annexes."
+    },
+    {
+      "id": "write-help",
+      "title": "Decide whether to ask PennMed trainees for grant-writing help",
+      "owner": "Kenneth",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2026-12-24",
+      "deadline": "Before the holidays",
+      "nextAction": "Decide, and send the email if the answer is yes",
+      "lastResponse": "Not recorded",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Optional. The decision has to be made before the holidays to be worth anything."
     },
     {
       "id": "write-circulate",
@@ -308,8 +369,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Send the draft to the team for feedback",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": ""
+      "source": "Zoom, 20 Dec 2026",
+      "note": "The draft was meant to be ready in mid-December so there would be time for analysis before submission."
     },
     {
       "id": "write-submit",
@@ -318,6 +379,7 @@
       "status": "Not started",
       "waitingOn": [
         "write-draft",
+        "write-help",
         "write-circulate",
         "copi-portal",
         "copi-confirm",
@@ -331,6 +393,21 @@
       "note": "The PI submits. ESRF moves a Friday deadline to the following Monday, so 15 January 2027 becomes Monday 18 January at 5pm CET."
     },
     {
+      "id": "copi-portal",
+      "title": "Get every co-PI registered in the ESRF User Portal",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [
+        "copi-confirm"
+      ],
+      "due": "2027-01-18",
+      "deadline": "Before submission",
+      "nextAction": "Send each confirmed co-PI the registration link",
+      "lastResponse": "Not recorded",
+      "source": "ESRF proposal submission guide, esrf.fr",
+      "note": "ESRF cannot list a co-investigator on the proposal unless that person has a User Portal account. Each PI also needs an ORCID and up to five key publications."
+    },
+    {
       "id": "dep-strategy",
       "title": "Finalize the beamline and sample strategy",
       "owner": "Unassigned",
@@ -339,27 +416,28 @@
         "dep-beamtime",
         "dep-tissue",
         "dep-models",
-        "dep-biosafety"
+        "dep-biosafety",
+        "dep-twopass"
       ],
       "due": "2027-01-18",
       "deadline": "Before 18 Jan",
       "nextAction": "Finalize the beamline and sample strategy",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
       "note": ""
     },
     {
       "id": "dep-beamtime",
       "title": "Plan the ID16A and ID21 beamtime allocation",
       "owner": "Unassigned",
-      "status": "Not started",
+      "status": "In progress",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before 18 Jan",
-      "nextAction": "Write a detailed plan",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Responsible: the scientific leads and the ESRF advisors. No single owner named."
+      "nextAction": "Write the three-year table and the first six-month request",
+      "lastResponse": "9 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Settled on 9 Dec: ID16A and ID21 only, for all three years. BM18 and BM5 are deferred on ESRF advice relayed by Montserrat from Michael Krisch and Joanne, and can be added later by a separate proposal. Eighteen shifts per six-month application."
     },
     {
       "id": "dep-tissue",
@@ -371,8 +449,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Get specific commitments for tissue",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Responsible: Claire and collaborators."
+      "source": "Minutes, 9 Dec 2026",
+      "note": "The King's collection is one of the largest UK MND and FTD sets and holds a large C9 group. Tissue is now in the plan from the first scheduling period, so this is on the critical path rather than a year-three question."
     },
     {
       "id": "dep-models",
@@ -384,21 +462,34 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Confirm the models and timelines",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Responsible: Jeroen and collaborators."
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Also still open: which seeded model is the reference. Magdalini and Carlo have the established one, David and Sarah have new lines in preparation, and Benjamin advised caution about patient-derived seeding until the structures are known."
     },
     {
       "id": "dep-biosafety",
-      "title": "Resolve biosafety for frozen-hydrated samples",
+      "title": "Make the case to ESRF safety for frozen-hydrated samples",
       "owner": "Unassigned",
       "status": "Blocked",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before 18 Jan",
-      "nextAction": "Get a decision from ESRF safety",
+      "nextAction": "Put the case to ESRF safety",
+      "lastResponse": "9 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "French regulation treats TDP-43 as prion-like, so tissue and cells are currently required to be chemically fixed, and fixation leaches metals. Frozen-hydrated is what the science needs. The argument rests on the consortium's own containment expertise and on existing cryo imaging of human Parkinson's tissue, where alpha-synuclein carries comparable domains."
+    },
+    {
+      "id": "dep-twopass",
+      "title": "Ask whether cryopreserved samples survive imaging well enough to relabel",
+      "owner": "Sylvain and Richard",
+      "status": "Awaiting response",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Get an answer from them",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Unresolved. Responsible: the ESRF advisors and the scientific leads. No single owner named."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "If a sample can be imaged for metals and then fixed, permeabilised and relabelled, the metal question and the identity question stop competing. This is the single answer that most changes what aim 2 can promise."
     },
     {
       "id": "dep-replicate",
@@ -409,9 +500,51 @@
       "due": null,
       "deadline": "Next beamtime",
       "nextAction": "Plan the replication for the next beamtime",
+      "lastResponse": "9 Dec 2026",
+      "source": "Minutes, 9 Dec 2026",
+      "note": "Agreed on 9 Dec not to publish the June data until it is reproduced. It can still be used inside the hub proposal."
+    },
+    {
+      "id": "dep-regeneron",
+      "title": "Get permission to name the partner mouse model",
+      "owner": "Yentli",
+      "status": "Awaiting response",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Ask for permission, and about joining as a stable user",
       "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Planned for the next beamtime."
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Also open: whether an industry member changes the cost of beamtime. That is a question for ESRF.",
+      "showNext": true
+    },
+    {
+      "id": "dep-allen",
+      "title": "Ask Indu about the Allen Institute cohort",
+      "owner": "Yentli",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Make the introduction",
+      "lastResponse": "Not recorded",
+      "source": "Zoom, 20 Dec 2026",
+      "note": "Would give imaging and spatial omics on the same human tissue.",
+      "showNext": true
+    },
+    {
+      "id": "dep-resources",
+      "title": "Collect the resources each group brings",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Ask every group for staff time, funding and equipment",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub project description template, esrf.fr",
+      "note": "The template asks for the consortium's human, financial and technical resources, and separately for what is required from ESRF. The October minutes recorded that it does not ask for resources. The template does.",
+      "showNext": true
     },
     {
       "id": "dep-staff",
