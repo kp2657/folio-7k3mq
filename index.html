@@ -70,7 +70,7 @@
     .mark-label { top: 1.25rem; font-size: 11px; }
     .mark-label.proposed { color: #8a5a12; }
     .mark-label.deadline { color: #9d1c1c; font-weight: 700; }
-    .mark-label.today { color: var(--ink); font-weight: 700; }
+    .mark-label.today { color: var(--ink); font-weight: 700; top: 0.15rem; }
 
     .grow { border-bottom: 1px solid var(--line); min-height: 3.35rem; }
     .grow.group { min-height: 2.3rem; background: #f3f3f3; }
@@ -351,8 +351,11 @@
         const dep = map[id];
         if (!dep || !dep.due) return;
         const depDue = parseDate(dep.due);
-        if (depDue <= windowEnd && depDue > start) start = depDue;
+        if (depDue <= windowEnd && depDue > start && depDue < due) start = depDue;
       });
+      if (due < today && today <= windowEnd) {
+        return { open: false, left: pos(due), width: Math.max(pos(today) - pos(due), 2), outside: "" };
+      }
       if (start > due) start = due;
       return { open: false, left: pos(start), width: Math.max(pos(due) - pos(start), 2), outside: "" };
     }
