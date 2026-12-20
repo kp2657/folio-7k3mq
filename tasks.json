@@ -37,8 +37,8 @@
     },
     {
       "id": "lead-coordinator",
-      "title": "Finalize the co-lead arrangement with Claire",
-      "owner": "Unassigned",
+      "title": "Finalize Sandra's co-lead arrangement with Claire",
+      "owner": "Sandra",
       "status": "Confirmed",
       "waitingOn": [
         "lead-claire"
@@ -48,7 +48,7 @@
       "nextAction": "Finalize the co-lead arrangement with Claire",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Confirmed willing to coordinate and serve as co-PI. The 20 Dec list did not name this person."
+      "note": "Sandra confirmed she is willing to coordinate and serve as co-PI."
     },
     {
       "id": "lead-claire",
