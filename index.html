@@ -104,18 +104,24 @@
     }
     .bar:focus-visible, .item:focus-visible, .chip:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
-    .status-Unassigned { background-color: var(--unknown-bg); color: var(--unknown); }
-    .status-Question { background-color: var(--question-bg); color: var(--question); }
+    .status-Confirmed, .status-Agreed { background-color: var(--done-bg); color: var(--done); }
+    .status-Interested { background-color: #e6def5; color: #4b2f86; }
+    .status-Proposed { background-color: var(--question-bg); color: var(--question); }
+    .status-Awaiting-response { background-color: var(--unknown-bg); color: var(--unknown); }
+    .status-Blocked { background-color: var(--blocked-bg); color: var(--blocked); }
+    .status-Past-due { background-color: #9d1c1c; color: #fff; }
     .status-Not-started { background-color: var(--notstarted-bg); color: var(--notstarted); }
     .status-In-progress { background-color: var(--progress-bg); color: var(--progress); }
-    .status-Blocked { background-color: var(--blocked-bg); color: var(--blocked); }
     .status-Done { background-color: var(--done-bg); color: var(--done); }
-    .swatch.status-Unassigned { background: var(--unknown); }
-    .swatch.status-Question { background: var(--question); }
+    .swatch.status-Confirmed, .swatch.status-Agreed, .swatch.status-Done { background: var(--done); }
+    .swatch.status-Interested { background: #4b2f86; }
+    .swatch.status-Proposed { background: var(--question); }
+    .swatch.status-Awaiting-response { background: var(--unknown); }
+    .swatch.status-Blocked { background: var(--blocked); }
+    .swatch.status-Past-due { background: #9d1c1c; }
     .swatch.status-Not-started { background: var(--notstarted); }
     .swatch.status-In-progress { background: var(--progress); }
-    .swatch.status-Blocked { background: var(--blocked); }
-    .swatch.status-Done { background: var(--done); }
+    .grow.group .task-label { padding-top: 0.9rem; }
 
     footer { color: var(--muted); font-size: 13px; padding: 0.4rem 0 2rem; }
 
@@ -138,7 +144,7 @@
 <body>
   <div class="wrap">
     <header class="top">
-      <p class="howto">An indented row depends on the row above it. A striped bar has no date. Hover a name to see only that person's rows.</p>
+      <p class="howto">An indented row is part of the goal above it. A striped bar has no date. Hover a name to see only that person's rows. Hover a status to see what it means. Click a row for the last response, source, next action, owner, and deadline.</p>
       <div class="people" id="people"></div>
       <div class="statuses" id="statuses"></div>
     </header>
@@ -157,7 +163,19 @@
     </div>
   </dialog>
   <script>
-    const STATUSES = ["Unassigned", "Question", "Not started", "In progress", "Blocked", "Done"];
+    const STATUSES = ["Confirmed", "Agreed", "Interested", "Proposed", "Awaiting response", "Blocked", "Past due", "Not started", "In progress", "Done"];
+    const STATUS_MEANING = {
+      "Confirmed": "The person explicitly accepted the role or commitment.",
+      "Agreed": "The group agreed this scientific priority.",
+      "Interested": "The person said they are willing but has not finalized responsibilities.",
+      "Proposed": "Someone nominated the person or the idea. Not accepted.",
+      "Awaiting response": "An invitation went out. No acceptance is on record.",
+      "Blocked": "Waiting on an unresolved issue.",
+      "Past due": "The deadline passed and completion is not verified.",
+      "Not started": "No work on record.",
+      "In progress": "Work under way.",
+      "Done": "Finished."
+    };
     const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     let data = null;
     let ordered = [];
@@ -207,47 +225,70 @@
       }
       return [
         {
-          id: "proposal",
-          title: "",
+          id: "lead",
+          title: "Leadership and collaborators",
           blocks: [
             { rows: rows([
-              { id: "joanne-minutes", depth: 0 },
-              { id: "hub-email", depth: 1 }
+              { id: "lead-confirm", depth: 0 },
+              { id: "lead-coordinator", depth: 1 },
+              { id: "lead-claire", depth: 1 }
             ]) },
             { rows: rows([
-              { id: "data-package", depth: 0 },
-              { id: "meet-decision", depth: 1 }
-            ]) },
-            { rows: rows([
-              { id: "analysis-brief", depth: 0 },
-              { id: "data-analysis", depth: 1 }
-            ]) },
-            { rows: rows([
-              { id: "ask-sofia", depth: 0 },
-              { id: "ask-sylvain", depth: 0 }
-            ]) },
-            { rows: rows([
-              { id: "data-backup", depth: 0 }
-            ]) },
-            { rows: rows([
-              { id: "ltp-esrf", depth: 0 },
-              { id: "ltp-resource", depth: 1 },
-              { id: "ltp-coi", depth: 0 },
-              { id: "ltp-collect", depth: 1 },
-              { id: "ltp-aims", depth: 0 },
-              { id: "ltp-drafters", depth: 0 },
-              { id: "ltp-draft", depth: 0 },
-              { id: "ltp-submit", depth: 1 }
+              { id: "copi-confirm", depth: 0 },
+              { id: "copi-models", depth: 1 },
+              { id: "copi-steven", depth: 1 },
+              { id: "copi-shiva", depth: 1 },
+              { id: "copi-jeroen", depth: 1 },
+              { id: "copi-stable-designation", depth: 1 },
+              { id: "copi-stable-metals", depth: 1 },
+              { id: "copi-montserrat", depth: 1 },
+              { id: "copi-esrf-advisor", depth: 1 }
             ]) }
           ]
         },
         {
-          id: "safety",
-          title: "Safety",
+          id: "aims",
+          title: "Scientific aims",
           blocks: [
             { rows: rows([
-              { id: "safe-sop", depth: 0 },
-              { id: "safe-forms", depth: 0 }
+              { id: "aims-goals", depth: 0 },
+              { id: "aim-tdp43", depth: 1 },
+              { id: "aim-foci", depth: 1 },
+              { id: "aim-interactions", depth: 1 },
+              { id: "aim-tissue", depth: 1 },
+              { id: "aim-dyshomeostasis", depth: 1 },
+              { id: "aim-other-repeats", depth: 1 }
+            ]) }
+          ]
+        },
+        {
+          id: "write",
+          title: "Writing and submission",
+          blocks: [
+            { rows: rows([
+              { id: "write-submit", depth: 0 },
+              { id: "write-draft", depth: 1 },
+              { id: "write-circulate", depth: 1 },
+              { id: "copi-portal", depth: 1 }
+            ]) }
+          ]
+        },
+        {
+          id: "deps",
+          title: "Scientific dependencies",
+          blocks: [
+            { rows: rows([
+              { id: "dep-strategy", depth: 0 },
+              { id: "dep-beamtime", depth: 1 },
+              { id: "dep-tissue", depth: 1 },
+              { id: "dep-models", depth: 1 },
+              { id: "dep-biosafety", depth: 1 }
+            ]) },
+            { rows: rows([
+              { id: "dep-replicate", depth: 0 }
+            ]) },
+            { rows: rows([
+              { id: "dep-staff", depth: 0 }
             ]) }
           ]
         }
@@ -304,7 +345,8 @@
         return { open: true, left: 0, width: 100, outside: task.due ? fmt(parseDate(task.due)) : "" };
       }
       const due = parseDate(task.due);
-      let start = today > windowStart ? today : windowStart;
+      let start = task.start ? parseDate(task.start) : (today > windowStart ? today : windowStart);
+      if (start < windowStart) start = windowStart;
       task.waitingOn.forEach((id) => {
         const dep = map[id];
         if (!dep || !dep.due) return;
@@ -318,16 +360,19 @@
     function openDetail(task) {
       const map = byId();
       document.getElementById("d-title").textContent = task.title;
-      document.getElementById("d-meta").textContent = task.workstream + " · " + task.owner + " · " + task.status;
+      document.getElementById("d-meta").textContent = task.status + (STATUS_MEANING[task.status] ? ". " + STATUS_MEANING[task.status] : "");
       const list = document.getElementById("d-list");
       clear(list);
       const rows = [
+        ["Next action", task.nextAction || "Not recorded"],
+        ["Action owner", task.owner],
+        ["Deadline", task.deadline || (task.due ? fmt(parseDate(task.due)) : "No date")],
+        ["Last response", task.lastResponse || "Not recorded"],
+        ["Source", task.source || "Not recorded"],
         ["Waiting on", task.waitingOn.length ? task.waitingOn.map((id) => map[id] ? map[id].title : id).join("; ") : "Nothing"],
-        ["Blocks", blocksText(task).replace(/^Then /, "") || "Nothing"],
-        ["Needed by", task.due ? fmt(parseDate(task.due)) : "No date"],
-        ["Note", task.note],
-        ["Source", task.source]
+        ["Needed for", blocksText(task).replace(/^Then /, "") || "Nothing"]
       ];
+      if (task.note) rows.push(["Note", task.note]);
       rows.forEach(([term, value]) => {
         list.appendChild(el("dt", "", term));
         list.appendChild(el("dd", "", value));
@@ -380,8 +425,10 @@
       clear(bar);
       bar.appendChild(el("span", "kicker", "People"));
       const names = [];
-      data.people.forEach((person) => { if (names.indexOf(person.name) === -1) names.push(person.name); });
-      ["Unassigned"].forEach((name) => { if (names.indexOf(name) === -1) names.push(name); });
+      data.tasks.forEach((task) => {
+        namesIn(task.owner).forEach((name) => { if (name !== "Unassigned" && names.indexOf(name) === -1) names.push(name); });
+      });
+      names.push("Unassigned");
       const everyone = el("button", "chip", "Everyone");
       everyone.type = "button";
       everyone.dataset.name = "Everyone";
@@ -405,9 +452,11 @@
       const bar = document.getElementById("statuses");
       clear(bar);
       bar.appendChild(el("span", "kicker", "Status"));
-      ["All"].concat(STATUSES).forEach((status) => {
+      const used = STATUSES.filter((status) => data.tasks.some((task) => task.status === status));
+      ["All"].concat(used).forEach((status) => {
         const chip = el("button", "chip");
         chip.type = "button";
+        if (STATUS_MEANING[status]) chip.title = STATUS_MEANING[status];
         chip.setAttribute("aria-pressed", statusFilter === status ? "true" : "false");
         if (status !== "All") chip.appendChild(el("span", "swatch " + statusClass(status)));
         chip.appendChild(document.createTextNode(status));
@@ -434,7 +483,11 @@
       const scale = el("div", "scale");
       scale.appendChild(el("div"));
       const scaleTrack = el("div", "scale-track");
-      [windowStart, new Date(2026, 11, 1), new Date(2027, 0, 1)].forEach((date) => {
+      const monthStarts = [windowStart];
+      for (let d = new Date(windowStart.getFullYear(), windowStart.getMonth() + 1, 1); d < windowEnd; d = new Date(d.getFullYear(), d.getMonth() + 1, 1)) {
+        monthStarts.push(d);
+      }
+      monthStarts.forEach((date) => {
         const month = el("span", "month", MONTHS[date.getMonth()] + " " + date.getFullYear());
         month.style.left = pos(date) + "%";
         scaleTrack.appendChild(month);
@@ -482,6 +535,7 @@
         name.type = "button";
         name.addEventListener("click", () => openDetail(task));
         label.appendChild(name);
+        if (task.nextAction && task.nextAction !== task.title) label.appendChild(el("div", "meta", "Next: " + task.nextAction));
         label.appendChild(el("div", "rel", ""));
         row.appendChild(label);
 
@@ -503,7 +557,7 @@
           track.appendChild(line);
         }
         const box = geometry(task, map, today);
-        const barText = task.owner + (box.open ? (box.outside ? " · " + box.outside : " · No date") : "");
+        const barText = task.owner + (box.open ? " · " + (task.deadline || box.outside || "No date") : "");
         const bar = el("button", "bar " + statusClass(task.status) + (box.open ? " open" : ""), barText);
         bar.type = "button";
         bar.style.left = box.left + "%";
