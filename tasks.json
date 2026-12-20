@@ -53,7 +53,7 @@
     {
       "id": "lead-claire",
       "title": "Get Claire's direct confirmation as co-lead",
-      "owner": "Unassigned",
+      "owner": "Claire",
       "status": "Proposed",
       "waitingOn": [],
       "due": "2026-12-31",
@@ -70,8 +70,6 @@
       "status": "Awaiting response",
       "waitingOn": [
         "copi-models",
-        "copi-steven",
-        "copi-shiva",
         "copi-jeroen",
         "copi-stable-designation",
         "copi-stable-metals",
@@ -87,47 +85,21 @@
     },
     {
       "id": "copi-models",
-      "title": "Confirm the co-PI role and model commitments",
-      "owner": "Unassigned",
-      "status": "Proposed",
+      "title": "Confirm Magdalini's model commitments",
+      "owner": "Magdalini",
+      "status": "Interested",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Confirm the co-PI role and the model commitments",
+      "nextAction": "Confirm the model commitments",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Proposed co-PI. Scientific participation is established. The 20 Dec list did not name this person."
-    },
-    {
-      "id": "copi-steven",
-      "title": "Get Steven's acceptance and define his contribution",
-      "owner": "Unassigned",
-      "status": "Proposed",
-      "waitingOn": [],
-      "due": "2027-01-18",
-      "deadline": "Before submission",
-      "nextAction": "Get acceptance and define the contribution",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Steven Boeynaems. Proposed co-PI."
-    },
-    {
-      "id": "copi-shiva",
-      "title": "Get Shiva's acceptance and define his contribution",
-      "owner": "Unassigned",
-      "status": "Proposed",
-      "waitingOn": [],
-      "due": "2027-01-18",
-      "deadline": "Before submission",
-      "nextAction": "Get acceptance and define the contribution",
-      "lastResponse": "Not recorded",
-      "source": "Kenneth, 20 Dec 2026",
-      "note": "Shiva Tyagarajan. Proposed co-PI."
+      "note": "Scientific participation is established. The model commitments are not confirmed."
     },
     {
       "id": "copi-jeroen",
       "title": "Confirm Jeroen's acceptance and organoid contribution",
-      "owner": "Unassigned",
+      "owner": "Jeroen",
       "status": "Awaiting response",
       "waitingOn": [],
       "due": "2027-01-18",
@@ -139,8 +111,8 @@
     },
     {
       "id": "copi-stable-designation",
-      "title": "Ask whether a co-PI designation is also wanted",
-      "owner": "Unassigned",
+      "title": "Ask Sylvain whether he also wants a co-PI designation",
+      "owner": "Sylvain",
       "status": "Interested",
       "waitingOn": [],
       "due": "2027-01-18",
@@ -148,12 +120,12 @@
       "nextAction": "Clarify whether a co-PI designation is also wanted",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "This person said they would rather take part as a stable user. The 20 Dec list did not name them."
+      "note": "Sylvain said he would rather take part as a stable user."
     },
     {
       "id": "copi-stable-metals",
-      "title": "Define the metal-dyshomeostasis experiments",
-      "owner": "Unassigned",
+      "title": "Define Richard's metal-dyshomeostasis experiments",
+      "owner": "Richard",
       "status": "Interested",
       "waitingOn": [],
       "due": "2027-01-18",
@@ -161,12 +133,12 @@
       "nextAction": "Define the metal-dyshomeostasis experiments",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "This person said they would rather take part as a stable user. The 20 Dec list did not name them."
+      "note": "Richard said he would rather take part as a stable user."
     },
     {
       "id": "copi-montserrat",
       "title": "Clarify Montserrat's formal place in the consortium",
-      "owner": "Unassigned",
+      "owner": "Montserrat",
       "status": "Interested",
       "waitingOn": [],
       "due": "2027-01-18",
@@ -178,16 +150,16 @@
     },
     {
       "id": "copi-esrf-advisor",
-      "title": "Confirm the remaining application requirements",
-      "owner": "Unassigned",
+      "title": "Confirm the remaining application requirements with Joanne",
+      "owner": "Joanne",
       "status": "Not started",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Confirm the remaining application requirements with the ESRF advisor",
+      "nextAction": "Confirm the remaining application requirements",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "With the ESRF institutional advisor. The 20 Dec list did not name this person."
+      "note": "Joanne Mc Carthy is the ESRF institutional advisor."
     },
     {
       "id": "copi-portal",
