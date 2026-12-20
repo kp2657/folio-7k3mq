@@ -207,7 +207,8 @@
       "nextAction": "Define the quantitative measurements and controls",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed primary priority."
+      "note": "Agreed primary priority.",
+      "showNext": true
     },
     {
       "id": "aim-foci",
@@ -220,7 +221,8 @@
       "nextAction": "Specify the detection methods and models",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed primary priority."
+      "note": "Agreed primary priority.",
+      "showNext": true
     },
     {
       "id": "aim-interactions",
@@ -233,7 +235,8 @@
       "nextAction": "Narrow to feasible experiments",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed broader objective."
+      "note": "Agreed broader objective.",
+      "showNext": true
     },
     {
       "id": "aim-tissue",
@@ -246,7 +249,8 @@
       "nextAction": "Identify sample sources and preservation requirements",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Agreed approach."
+      "note": "Agreed approach.",
+      "showNext": true
     },
     {
       "id": "aim-dyshomeostasis",
@@ -259,7 +263,8 @@
       "nextAction": "Decide whether to include it as an exploratory work package",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Proposed by Richard and Sylvain."
+      "note": "Proposed by Richard and Sylvain.",
+      "showNext": true
     },
     {
       "id": "aim-other-repeats",
@@ -272,7 +277,8 @@
       "nextAction": "Decide whether to include it",
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
-      "note": "Secondary possibility."
+      "note": "Secondary possibility.",
+      "showNext": true
     },
     {
       "id": "write-draft",

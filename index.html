@@ -536,7 +536,7 @@
         name.type = "button";
         name.addEventListener("click", () => openDetail(task));
         label.appendChild(name);
-        if (task.nextAction && task.nextAction !== task.title) label.appendChild(el("div", "meta", "Next: " + task.nextAction));
+        if (task.showNext && task.nextAction) label.appendChild(el("div", "meta", "Next: " + task.nextAction));
         label.appendChild(el("div", "rel", ""));
         row.appendChild(label);
 
