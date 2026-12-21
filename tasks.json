@@ -239,7 +239,9 @@
         "aim-contact",
         "aim-c9year1",
         "aim-distance",
-        "aim-organoid-age"
+        "aim-organoid-age",
+        "aim-function",
+        "aim-causal"
       ],
       "due": "2026-12-18",
       "deadline": "18 Dec 2026",
@@ -725,6 +727,34 @@
       "lastResponse": "Not recorded",
       "source": "Minutes, 20 Dec 2026",
       "note": "Yentli's view is that aged organoids at around half a year may already model the environment better, which makes age the variable with the clearest prior and the first to test.",
+      "showNext": true
+    },
+    {
+      "id": "aim-function",
+      "title": "Pair metal content with loss of function and seeding competence",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": null,
+      "deadline": "No date",
+      "nextAction": "Agree the offline readouts for each model",
+      "lastResponse": "Not recorded",
+      "source": "Grid review, 21 Dec 2026",
+      "note": "Every living system in the grid carries both an elemental readout and a TDP-43 loss-of-function readout, measured offline at no cost in beamtime. Pairing them turns a comparison between models into a correlation with a functional outcome. Seeding competence is the same trick with an assay the member labs already run. The mouse uses mouse cryptic exon targets; human reporters such as STMN2 and UNC13A do not transfer.",
+      "showNext": true
+    },
+    {
+      "id": "aim-causal",
+      "title": "Cell-free test of whether metal drives aggregation",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": null,
+      "deadline": "No date",
+      "nextAction": "Ask who would run the zinc titration and the cation series",
+      "lastResponse": "Not recorded",
+      "source": "Grid review, 21 Dec 2026",
+      "note": "Everything measured so far is an association. Nothing shows the metal is load-bearing rather than incidental, and a reviewer will ask. Titrating zinc into recombinant TDP-43, and forming quadruplex repeat RNA with different cations, test it directly and almost entirely off the beamline. Sits inside aim 1.",
       "showNext": true
     }
   ]
