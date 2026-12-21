@@ -241,7 +241,8 @@
         "aim-distance",
         "aim-organoid-age",
         "aim-function",
-        "aim-causal"
+        "aim-causal",
+        "write-objectives"
       ],
       "due": "2026-12-18",
       "deadline": "18 Dec 2026",
@@ -787,6 +788,34 @@
       "lastResponse": "Not recorded",
       "source": "ESRF hub project description template",
       "note": "Five hundred characters is about eighty words, so it has to be drafted rather than lifted from a CV. The five papers may be from the proposers or from the literature, so they do not all have to be the PI own work.",
+      "showNext": true
+    },
+    {
+      "id": "write-objectives",
+      "title": "Agree the three general objectives and twelve specific objectives",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": "2026-12-31",
+      "deadline": "Before section 3 is written",
+      "nextAction": "Get the writing group to sign off the numbering",
+      "lastResponse": "Not recorded",
+      "source": "Objectives drafted, 21 Dec 2026",
+      "note": "Section 2c of the form. Three general objectives: what an elemental measurement means and whether the metal is load-bearing; which model systems carry the human aggregate faithfully; and the C9 species and their relationships in human disease. The deliverables and the beamtime table both cite these identifiers, so nothing downstream can be written tightly until the numbering is fixed.",
+      "showNext": true
+    },
+    {
+      "id": "write-chelator",
+      "title": "Choose the chelation criterion, then the agent",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before objective 1.5 is written",
+      "nextAction": "Decide what the chelation arm is for",
+      "lastResponse": "Not recorded",
+      "source": "Objectives drafted, 21 Dec 2026",
+      "note": "Two goals pull in opposite directions. Proving metal is load-bearing wants a selective cell-permeant research tool, where clinical precedent is irrelevant. Telling a developer which model to use wants an agent a developer would take forward, which argues for trial history even though it is blunter. A shortlist with tradeoffs is drafted.",
       "showNext": true
     }
   ]
