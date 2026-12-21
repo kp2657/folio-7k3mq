@@ -46,8 +46,8 @@
       "deadline": "Before submission",
       "nextAction": "Agree who is named as PI",
       "lastResponse": "20 Dec 2026",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Sylvain suggested Sandra as PI with Yentli as co-PI. Yentli cannot be PI: she is a student and is moving to Lilly. The PI must sit at an ESRF Member or Associate institution, and an ESRF scientist can be an investigator but never the PI.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Sandra in Portugal satisfies the member-country rule. Yentli cannot be PI: she is a student and is moving to Lilly. An ESRF scientist can be an investigator but never the PI.",
       "showNext": true
     },
     {
@@ -95,10 +95,10 @@
       ],
       "due": "2027-01-18",
       "deadline": "Before submission",
-      "nextAction": "Send the co-PI offers",
+      "nextAction": "Send the co-PI offers when the aims are ready",
       "lastResponse": "20 Dec 2026",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "The form has six PI slots. The offers are held until Sandra approves the leadership arrangement. Do not mark a proposed co-PI as confirmed because Yentli nominated them. Confirmed means the person accepted the role."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Six named: Sandra, Claire, Magdalini, Jeroen, Steven, Shiva. Yentli will send the offers once the aims are ready even if Sandra has not replied, because the proposal cannot wait on one reply. Only Sandra is confirmed, and the rules need at least three independent groups, so written confirmation from two more is needed before submission."
     },
     {
       "id": "copi-models",
@@ -112,8 +112,8 @@
       "deadline": "Before submission",
       "nextAction": "Send the offer once the leadership question is settled",
       "lastResponse": "Said she would do whatever is needed.",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Willing. The offer itself has not gone out. Her seeded models are the likely backbone for the first aims."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Said she would do whatever is needed, so the offer goes to her. The offer itself has not gone out. Her seeded models carry only TDP-43 aggregates, which is what makes them the cleanest year-one measurement."
     },
     {
       "id": "copi-jeroen",
@@ -127,8 +127,8 @@
       "deadline": "Before submission",
       "nextAction": "Send the offer once the leadership question is settled",
       "lastResponse": "Said he would do whatever is needed.",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Willing. The offer itself has not gone out. He brings the C9 organoids and the physician-assisted-death donor route."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Said he would do whatever is needed. He brings organoids and the Netherlands physician-assisted-death brains, which Claire's biobank does not hold. Someone dying of hypoxemic respiratory failure in ALS shows oxygen-deprivation signatures in the brain; a planned death gives a different profile, and nobody has compared TDP-43 aggregates between the two."
     },
     {
       "id": "copi-steven",
@@ -140,13 +140,13 @@
       "deadline": "As soon as possible",
       "nextAction": "Arrange the meeting",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Proposed co-PI. He holds the repeat RNA and dipeptide repeat side, which is most of aim 2.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Steven Boeynaems. Proposed co-PI. He shapes how the C9 species enter the aims beyond year one, which is most of aim 2. His institution is not on file and the application needs it.",
       "showNext": true
     },
     {
       "id": "copi-shiva",
-      "title": "Approach Shiva about a co-PI role",
+      "title": "Send Shiva the co-PI offer",
       "owner": "Yentli",
       "status": "Proposed",
       "waitingOn": [],
@@ -154,8 +154,8 @@
       "deadline": "Before submission",
       "nextAction": "Make the approach",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Proposed co-PI, to make up a team of six.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Shiva Tyagarajan, Center for Neuroscience and Cell Biology, University of Coimbra. A TDP-43 expert Sandra put forward, whose beamline collaborator died.",
       "showNext": true
     },
     {
@@ -168,8 +168,8 @@
       "deadline": "Before submission",
       "nextAction": "Record him as a stable user on the ID16A request",
       "lastResponse": "Declined the co-PI designation.",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "He turned down co-PI and asked to be a heavy beamline user instead. That question is now answered and should not be reopened."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "He turned down co-PI and asked to be a heavy beamline user. Still worth asking whether he will be listed as a Co-Investigator in ESRF's sense: as ESRF staff he can be one, but never the PI."
     },
     {
       "id": "copi-stable-metals",
@@ -181,8 +181,8 @@
       "deadline": "Before submission",
       "nextAction": "Record him as a stable user and name him on the ID21 request",
       "lastResponse": "Declined the co-PI designation.",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "He turned down co-PI and asked to be a heavy beamline user instead. No one else on the team runs ID21, so he is the closest thing to that expertise."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "He turned down co-PI and asked to be a heavy beamline user. No one else on the team runs ID21, so he is the closest thing to that expertise, and his own current proposals need checking against the rule that standard proposals in the same field should be handled inside the hub."
     },
     {
       "id": "copi-montserrat",
@@ -341,8 +341,8 @@
       "deadline": "18 Dec to 18 Jan",
       "nextAction": "Draft the proposal",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Thirty A4 pages maximum, Times New Roman 12 point or larger, plus up to twenty pages of annexes."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Thirty A4 pages maximum, Times New Roman 12 point or larger, plus up to twenty pages of annexes. Getting the aims in front of the prospective co-PIs early makes the aims better, so writing runs in parallel with the confirmations."
     },
     {
       "id": "write-help",
@@ -354,8 +354,8 @@
       "deadline": "Before the holidays",
       "nextAction": "Decide, and send the email if the answer is yes",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Optional. The decision has to be made before the holidays to be worth anything."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Optional. It has to be decided before Christmas, because responses dry up over the holiday."
     },
     {
       "id": "write-circulate",
@@ -383,7 +383,10 @@
         "write-circulate",
         "copi-portal",
         "copi-confirm",
-        "dep-strategy"
+        "dep-strategy",
+        "dep-ministry",
+        "dep-consult",
+        "gov-board"
       ],
       "due": "2027-01-18",
       "deadline": "18 Jan 2027, 5pm CET",
@@ -417,7 +420,8 @@
         "dep-tissue",
         "dep-models",
         "dep-biosafety",
-        "dep-twopass"
+        "dep-twopass",
+        "dep-ministry"
       ],
       "due": "2027-01-18",
       "deadline": "Before 18 Jan",
@@ -436,8 +440,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Write the three-year table and the first six-month request",
       "lastResponse": "9 Dec 2026",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Settled on 9 Dec: ID16A and ID21 only, for all three years. BM18 and BM5 are deferred on ESRF advice relayed by Montserrat from Michael Krisch and Joanne, and can be added later by a separate proposal. Eighteen shifts per six-month application."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "ID16A and ID21 only, for all three years. BM18 and BM5 deferred on ESRF advice. Open: whether the 18-shift limit is per beamline or across both. The rule allows up to 18 per beamline per period, so the current request may be half what it could be. Also open: the current Long Term Project, Block Allocation Group and HUB load on each beamline, against the 30 percent ceiling."
     },
     {
       "id": "dep-tissue",
@@ -449,8 +453,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Get specific commitments for tissue",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "The King's collection is one of the largest UK MND and FTD sets and holds a large C9 group. Tissue is now in the plan from the first scheduling period, so this is on the critical path rather than a year-three question."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "The King's collection is one of the largest UK MND and FTD sets with a large C9 group. Needed next: how many C9 cases have frozen tissue rather than formalin-fixed only, and whether serology exists for the archival cases, which the import dossier requires."
     },
     {
       "id": "dep-models",
@@ -462,21 +466,21 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Confirm the models and timelines",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Also still open: which seeded model is the reference. Magdalini and Carlo have the established one, David and Sarah have new lines in preparation, and Benjamin advised caution about patient-derived seeding until the structures are known."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Open per model: whether each seeded model carries a fluorescent tag, which decides reporter against antibody across the whole detection column; whether the UT Southwestern model has a C9 background; and whether the C9 iPSC neurons and organoids form aggregates without seeding, and at what age."
     },
     {
       "id": "dep-biosafety",
-      "title": "Make the case to ESRF safety for frozen-hydrated samples",
+      "title": "Ask the ESRF Biosafety Officer whether cryo-fixation counts as physical fixation",
       "owner": "Unassigned",
-      "status": "Blocked",
+      "status": "Not started",
       "waitingOn": [],
       "due": "2027-01-18",
       "deadline": "Before 18 Jan",
-      "nextAction": "Put the case to ESRF safety",
+      "nextAction": "Send the question to expsaf@esrf.fr",
       "lastResponse": "9 Dec 2026",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "French regulation treats TDP-43 as prion-like, so tissue and cells are currently required to be chemically fixed, and fixation leaches metals. Frozen-hydrated is what the science needs. The argument rests on the consortium's own containment expertise and on existing cryo imaging of human Parkinson's tissue, where alpha-synuclein carries comparable domains."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "The highest-leverage open item. The ESRF rule reads that all level 2 and above samples must be chemically or physically fixed. Cryo-fixation is a physical fixation, and nobody has put that reading to the Officer. Two parts: does it count, and what containment would be accepted for a sample that stays frozen and sealed, given that freezing does not inactivate a prion-like seed. Ask in the same message whether iPSC neurons and organoids count as human derivatives. The rule's own mention of cryo-microscopes supports the reading."
     },
     {
       "id": "dep-twopass",
@@ -488,8 +492,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Get an answer from them",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "If a sample can be imaged for metals and then fixed, permeabilised and relabelled, the metal question and the identity question stop competing. This is the single answer that most changes what aim 2 can promise."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Two untested things sit under it. Sample recovery after cryo imaging is not described on any official ESRF page, and nobody has shown that epitopes and RNA survive the X-ray dose. It is tested in the first period on mouse tissue, where failure is cheap. If it fails, aim 2 falls back to adjacent registered sections and the reporter."
     },
     {
       "id": "dep-replicate",
@@ -501,8 +505,8 @@
       "deadline": "Next beamtime",
       "nextAction": "Plan the replication for the next beamtime",
       "lastResponse": "9 Dec 2026",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Agreed on 9 Dec not to publish the June data until it is reproduced. It can still be used inside the hub proposal."
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Agreed not to publish the June data until it is reproduced. It can still be used inside the hub proposal. Also unrecorded: which model produced which part of the June dataset, and how the aggregates were located in the X-ray maps."
     },
     {
       "id": "dep-regeneron",
@@ -514,8 +518,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Ask for permission, and about joining as a stable user",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Also open: whether an industry member changes the cost of beamtime. That is a question for ESRF.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Accessed through a private partnership, findings being published, no NDA signed, so the text about it is redacted before anything leaves the group. Ask also whether they want to be a beamline user, and whether they would fund part of the project. Mouse tissue is not scarce, which is why it is the right place to set the section protocol and test sequential imaging.",
       "showNext": true
     },
     {
@@ -528,8 +532,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Make the introduction",
       "lastResponse": "Not recorded",
-      "source": "Zoom, 20 Dec 2026",
-      "note": "Would give imaging and spatial omics on the same human tissue.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "The Allen Institute is ramping up collection of brain and spinal cord from ALS, C9 ALS and C9 FTD with spatial omics and deep phenotyping. Yentli's email to their biology lead is unanswered; Indu is pursuing the contact in parallel.",
       "showNext": true
     },
     {
@@ -542,8 +546,8 @@
       "deadline": "Before 18 Jan",
       "nextAction": "Ask every group for staff time, funding and equipment",
       "lastResponse": "Not recorded",
-      "source": "ESRF hub project description template, esrf.fr",
-      "note": "The template asks for the consortium's human, financial and technical resources, and separately for what is required from ESRF. The October minutes recorded that it does not ask for resources. The template does.",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "The template asks for the consortium's human, financial and technical resources and separately for what is required from ESRF. The October minutes recorded that it does not. The honest answer is that the hub needs little money, mainly enough to let people ship samples, because the users work in six-month increments and already hold the tissue.",
       "showNext": true
     },
     {
@@ -558,6 +562,102 @@
       "lastResponse": "Not recorded",
       "source": "Kenneth, 20 Dec 2026",
       "note": "Responsible: consortium leadership. No single owner named."
+    },
+    {
+      "id": "dep-ministry",
+      "title": "Settle whether ESRF will lodge the tissue import dossier before approval",
+      "owner": "Joanne",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Ask Joanne which it is",
+      "lastResponse": "Not recorded",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Importing human tissue needs French Research Ministry authorisation, and the dossier must reach the Ministry three months before the experiment. For an experiment at the end of July 2027 that means lodging by the end of April, about a week after the panels meet on 22 and 23 April. Either ESRF submits before the hub is approved, or the first human sections slip a period. This cuts against the 9 December agreement that tissue runs in parallel from the start, and the three-year table should be written to the answer.",
+      "showNext": true
+    },
+    {
+      "id": "dep-consult",
+      "title": "Consult ESRF Management and the beamline staff before submitting",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Assign someone to the Management consultation and find an ID21 contact",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub proposal page, esrf.fr",
+      "note": "Required before submission. Sylvain and Peter cover ID16A. No ID21 contact is named anywhere, and nobody is assigned to the Management consultation."
+    },
+    {
+      "id": "dep-existing",
+      "title": "Fold the existing beamline proposals into the hub",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Describe how the existing proposals relate to the hub",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub proposal page, esrf.fr",
+      "note": "Standard proposals in the same field on the same beamlines should be handled inside the hub. Sandra's accepted ID16A time on TDP-43 paraspeckles falls under this. Richard's current proposals need checking too."
+    },
+    {
+      "id": "gov-board",
+      "title": "Draft the governance and the beamtime distribution mechanism",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Draft the steering board, membership and beamtime rules",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub project description template, esrf.fr",
+      "note": "The rules require a coordination or steering board handling membership requests, scientific evaluation, and beamtime priority and distribution. The hub web page required after approval must describe the internal distribution mechanism, so it has to be written now. Nobody has drafted any of it.",
+      "showNext": true
+    },
+    {
+      "id": "gov-reports",
+      "title": "Name an owner for the annual report records",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2027-01-18",
+      "deadline": "Before 18 Jan",
+      "nextAction": "Name the owner",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub proposal page, esrf.fr",
+      "note": "The annual report covers new members, beamtime distribution, and a breakdown by project, PI and study, due 31 January each year. Someone has to keep shift-level records from the first period. Emily already coordinates research across CureC9 projects.",
+      "showNext": true
+    },
+    {
+      "id": "write-review",
+      "title": "Review the grid and the three draft aims",
+      "owner": "Yentli and Kenneth",
+      "status": "Not started",
+      "waitingOn": [
+        "write-grid"
+      ],
+      "due": "2026-12-22",
+      "deadline": "About 36 hours after 20 Dec",
+      "nextAction": "Reconvene",
+      "lastResponse": "Not recorded",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": ""
+    },
+    {
+      "id": "write-grid",
+      "title": "Deliver the model grid and three draft aims",
+      "owner": "Kenneth",
+      "status": "Done",
+      "waitingOn": [],
+      "due": "2026-12-21",
+      "deadline": "Monday night, 21 Dec",
+      "nextAction": "Send a new ETA if the date slips",
+      "lastResponse": "21 Dec 2026",
+      "source": "Minutes and draft, 20 Dec 2026",
+      "note": "Delivered with the six-month beamline request drafted in tandem."
     }
   ]
 }

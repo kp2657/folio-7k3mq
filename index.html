@@ -271,10 +271,18 @@
           blocks: [
             { rows: rows([
               { id: "write-submit", depth: 0 },
+              { id: "write-grid", depth: 1 },
+              { id: "write-review", depth: 1 },
               { id: "write-draft", depth: 1 },
               { id: "write-help", depth: 1 },
               { id: "write-circulate", depth: 1 },
               { id: "copi-portal", depth: 1 }
+            ]) },
+            { rows: rows([
+              { id: "gov-board", depth: 0 },
+              { id: "gov-reports", depth: 0 },
+              { id: "dep-consult", depth: 0 },
+              { id: "dep-existing", depth: 0 }
             ]) }
           ]
         },
@@ -288,6 +296,7 @@
               { id: "dep-tissue", depth: 1 },
               { id: "dep-models", depth: 1 },
               { id: "dep-biosafety", depth: 1 },
+              { id: "dep-ministry", depth: 1 },
               { id: "dep-twopass", depth: 1 }
             ]) },
             { rows: rows([
