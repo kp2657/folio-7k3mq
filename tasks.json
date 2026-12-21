@@ -237,7 +237,9 @@
         "aim-dyshomeostasis",
         "aim-other-repeats",
         "aim-contact",
-        "aim-c9year1"
+        "aim-c9year1",
+        "aim-distance",
+        "aim-organoid-age"
       ],
       "due": "2026-12-18",
       "deadline": "18 Dec 2026",
@@ -276,16 +278,16 @@
     },
     {
       "id": "aim-interactions",
-      "title": "TDP-43, RNA-foci, and DPR interactions",
+      "title": "Relationships between the aggregate species",
       "owner": "Unassigned",
       "status": "Agreed",
       "waitingOn": [],
       "due": null,
       "deadline": "No date",
-      "nextAction": "Narrow to feasible experiments",
+      "nextAction": "Define what counts as a feature holding across systems",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Agreed broader objective.",
+      "source": "Minutes, 20 Dec 2026",
+      "note": "Yentli named this as the aim-3 candidate that matters, because a feature present in every system is a target whose validity does not depend on the model, and a therapeutic aimed at those interactions needs them to be real in more than one dish. TDP-43 with antisense foci is the leading pair.",
       "showNext": true
     },
     {
@@ -691,6 +693,38 @@
       "lastResponse": "Not recorded",
       "source": "Grid and aims review, 21 Dec 2026",
       "note": "Both paths are drafted. A TDP-43-only year one is methodologically clean, because one tag identifies every aggregate and the antibody separation problem disappears, but a hub named for C9 pathology spending its first year on TDP-43 invites the obvious objection. Putting C9 species in year one answers that but needs permeabilisation or the untested sequential protocol in the same period as the June reproduction.",
+      "showNext": true
+    },
+    {
+      "id": "aim-distance",
+      "title": "Define the model-to-tissue distance measure",
+      "owner": "Unassigned",
+      "status": "Proposed",
+      "waitingOn": [
+        "dep-ministry"
+      ],
+      "due": "2027-01-18",
+      "deadline": "Before the aims are final",
+      "nextAction": "Agree the readout panel and the reference",
+      "lastResponse": "Not recorded",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "Aim 3 stays vague without it. Deviation of each model from the human tissue reference across elemental composition, metal coordination, contact sites, morphology and chelator response, with human C9 brain at distance zero. It depends on the tissue reference, so if the import dossier slips, this slips with it.",
+      "showNext": true
+    },
+    {
+      "id": "aim-organoid-age",
+      "title": "Test organoid age as the first intervention",
+      "owner": "Jeroen",
+      "status": "Proposed",
+      "waitingOn": [
+        "aim-distance"
+      ],
+      "due": null,
+      "deadline": "Year three",
+      "nextAction": "Agree the ages to compare",
+      "lastResponse": "Not recorded",
+      "source": "Minutes, 20 Dec 2026",
+      "note": "Yentli's view is that aged organoids at around half a year may already model the environment better, which makes age the variable with the clearest prior and the first to test.",
       "showNext": true
     }
   ]
