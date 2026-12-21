@@ -140,8 +140,8 @@
       "deadline": "As soon as possible",
       "nextAction": "Arrange the meeting",
       "lastResponse": "Not recorded",
-      "source": "Minutes and draft, 20 Dec 2026",
-      "note": "Steven Boeynaems. Proposed co-PI. He shapes how the C9 species enter the aims beyond year one, which is most of aim 2. His institution is not on file and the application needs it.",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "Steven Boeynaems. Proposed co-PI. The meeting also settles an open scientific decision: how much C9 is in year one. What can be inferred about the eight species without permeabilising, which species to add first, and whether any reporter distinguishes sense from antisense without probes. His institution is not on file and the application needs it.",
       "showNext": true
     },
     {
@@ -235,7 +235,9 @@
         "aim-interactions",
         "aim-tissue",
         "aim-dyshomeostasis",
-        "aim-other-repeats"
+        "aim-other-repeats",
+        "aim-contact",
+        "aim-c9year1"
       ],
       "due": "2026-12-18",
       "deadline": "18 Dec 2026",
@@ -296,22 +298,22 @@
       "deadline": "No date",
       "nextAction": "Identify sample sources and preservation requirements",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Agreed approach, and agreed on 9 Dec to run in parallel from the first scheduling period rather than at the end. Protocols are optimised on abundant material first so scarce human samples are not spent establishing methods.",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "Agreed to run in parallel rather than at the end. On current reading the Ministry dossier cannot clear in time for the first scheduling period, so the table is written with human sections from the second period. That is a schedule constraint, not a change of intent, and it moves forward if ESRF agrees to submit the dossier before the hub is approved.",
       "showNext": true
     },
     {
       "id": "aim-dyshomeostasis",
       "title": "Metal dyshomeostasis and disease progression",
       "owner": "Unassigned",
-      "status": "Proposed",
+      "status": "Agreed",
       "waitingOn": [],
       "due": null,
       "deadline": "No date",
-      "nextAction": "Decide whether to include it as an exploratory work package",
+      "nextAction": "Write the chelation arm as a deliverable in aim 1",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Proposed by Richard and Sylvain.",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "In scope. Applying the same chelating agent across the model systems is the only part of the three years that acts on a system rather than describing it, and it is what tells a drug developer which model to use when testing a chelator. The agent has not been chosen.",
       "showNext": true
     },
     {
@@ -322,10 +324,10 @@
       "waitingOn": [],
       "due": null,
       "deadline": "No date",
-      "nextAction": "Decide whether to include it",
+      "nextAction": "Raise with Sandra that it is out of the January scope",
       "lastResponse": "Not recorded",
-      "source": "Minutes, 9 Dec 2026",
-      "note": "Kept as a secondary arm at Sandra's suggestion. SCA3 and Machado-Joseph, alongside her submitted SCA37 work on iron in RNA repeat aggregates.",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "Sandra proposed it, starting from her submitted work on iron in SCA37 RNA aggregates. Left out of the three aims for January because it costs shifts in a hub named for C9. Recorded rather than dropped, and the first candidate if the hub is extended. It should be raised with her rather than quietly disappearing.",
       "showNext": true
     },
     {
@@ -658,6 +660,36 @@
       "lastResponse": "21 Dec 2026",
       "source": "Minutes and draft, 20 Dec 2026",
       "note": "Delivered with the six-month beamline request drafted in tandem."
+    },
+    {
+      "id": "aim-contact",
+      "title": "Organelle contact sites",
+      "owner": "Unassigned",
+      "status": "Agreed",
+      "waitingOn": [],
+      "due": null,
+      "deadline": "No date",
+      "nextAction": "Ask Peter whether ID16A phase contrast resolves a contact site or only proximity",
+      "lastResponse": "Not recorded",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "In scope and cheap: label-free, so it rides along on every cryopreserved sample at no extra beamtime. Limited by post-mortem interval in tissue, which is part of why the Netherlands donor brains matter. Cryo-electron tomography is the comparator that certainly resolves them.",
+      "showNext": true
+    },
+    {
+      "id": "aim-c9year1",
+      "title": "Decide how much C9 is in year one",
+      "owner": "Yentli",
+      "status": "Proposed",
+      "waitingOn": [
+        "copi-steven"
+      ],
+      "due": "2027-01-18",
+      "deadline": "Before the aims are final",
+      "nextAction": "Settle it at the meeting with Steven",
+      "lastResponse": "Not recorded",
+      "source": "Grid and aims review, 21 Dec 2026",
+      "note": "Both paths are drafted. A TDP-43-only year one is methodologically clean, because one tag identifies every aggregate and the antibody separation problem disappears, but a hub named for C9 pathology spending its first year on TDP-43 invites the obvious objection. Putting C9 species in year one answers that but needs permeabilisation or the untested sequential protocol in the same period as the June reproduction.",
+      "showNext": true
     }
   ]
 }
