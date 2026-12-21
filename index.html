@@ -80,6 +80,9 @@
     .grow.dim { opacity: 0.22; }
     .grow.hot { background: var(--soft); }
     .grow.hot .task-label { box-shadow: inset 3px 0 0 var(--ink); }
+    .grow.pinned { background: #fbf6e8; }
+    .grow.pinned .task-label { box-shadow: inset 3px 0 0 #b07d16; }
+    .grow.pinned .item { font-weight: 600; }
     .task-label { padding: 0.45rem 0.8rem 0.45rem 0.7rem; display: flex; flex-direction: column; justify-content: center; gap: 0.12rem; }
     .grow.group .item { font-size: 13px; letter-spacing: 0.02em; text-transform: uppercase; }
     .item {
@@ -225,6 +228,15 @@
       }
       return [
         {
+          id: "pinned",
+          title: "",
+          blocks: [
+            { rows: rows([
+              { id: "dep-biosafety", depth: 0 }
+            ]) }
+          ]
+        },
+        {
           id: "lead",
           title: "Leadership and collaborators",
           blocks: [
@@ -297,7 +309,6 @@
               { id: "dep-beamtime", depth: 1 },
               { id: "dep-tissue", depth: 1 },
               { id: "dep-models", depth: 1 },
-              { id: "dep-biosafety", depth: 1 },
               { id: "dep-ministry", depth: 1 },
               { id: "dep-twopass", depth: 1 }
             ]) },
@@ -551,7 +562,7 @@
         group.blocks.forEach((block, blockIndex) => {
           block.rows.forEach((entry, rowIndex) => {
         const task = entry.task;
-        const row = el("div", "grow child d" + entry.depth + (blockIndex > 0 && rowIndex === 0 ? " gap" : ""));
+        const row = el("div", "grow child d" + entry.depth + (blockIndex > 0 && rowIndex === 0 ? " gap" : "") + (entry.task.pinned ? " pinned" : ""));
         row.dataset.id = task.id;
         row.dataset.owner = task.owner;
         row.dataset.group = group.id;

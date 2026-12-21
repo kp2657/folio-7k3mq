@@ -482,7 +482,9 @@
       "nextAction": "Send the question to expsaf@esrf.fr",
       "lastResponse": "9 Dec 2026",
       "source": "Minutes and draft, 20 Dec 2026",
-      "note": "The highest-leverage open item. The ESRF rule reads that all level 2 and above samples must be chemically or physically fixed. Cryo-fixation is a physical fixation, and nobody has put that reading to the Officer. Two parts: does it count, and what containment would be accepted for a sample that stays frozen and sealed, given that freezing does not inactivate a prion-like seed. Ask in the same message whether iPSC neurons and organoids count as human derivatives. The rule's own mention of cryo-microscopes supports the reading."
+      "note": "Pinned. No owner assigned yet, deliberately. The ESRF rule reads that all level 2 and above samples must be chemically or physically fixed. Cryo-fixation is a physical fixation, and nobody has put that reading to the Officer. Two parts: does it count, and what containment would be accepted for a sample that stays frozen and sealed, given that freezing does not inactivate a prion-like seed. Ask in the same message whether iPSC neurons and organoids count as human derivatives. The rule mentions cryo-microscopes, where samples are vitrified and not chemically fixed, which supports the reading.",
+      "pinned": true,
+      "showNext": true
     },
     {
       "id": "dep-twopass",
