@@ -340,7 +340,8 @@
       "owner": "Yentli and Kenneth",
       "status": "In progress",
       "waitingOn": [
-        "aims-goals"
+        "aims-goals",
+        "write-bios"
       ],
       "start": "2026-12-18",
       "due": "2027-01-18",
@@ -392,7 +393,8 @@
         "dep-strategy",
         "dep-ministry",
         "dep-consult",
-        "gov-board"
+        "gov-board",
+        "write-bios"
       ],
       "due": "2027-01-18",
       "deadline": "18 Jan 2027, 5pm CET",
@@ -755,6 +757,36 @@
       "lastResponse": "Not recorded",
       "source": "Grid review, 21 Dec 2026",
       "note": "Everything measured so far is an association. Nothing shows the metal is load-bearing rather than incidental, and a reviewer will ask. Titrating zinc into recombinant TDP-43, and forming quadruplex repeat RNA with different cations, test it directly and almost entirely off the beamline. Sits inside aim 1.",
+      "showNext": true
+    },
+    {
+      "id": "write-circulate-grid",
+      "title": "Circulate the model grid to collaborators for correction",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [],
+      "due": "2026-12-31",
+      "deadline": "With the co-PI offers",
+      "nextAction": "Send it and ask each person to correct their own row",
+      "lastResponse": "Not recorded",
+      "source": "Grid and outlines, 21 Dec 2026",
+      "note": "A clean version exists with no unpublished partner material and no internal flags. It asks three things of each person: corrections to their row, rough sample numbers and how material is preserved, and whether they want to be a stable user, an occasional user, or neither.",
+      "showNext": true
+    },
+    {
+      "id": "write-bios",
+      "title": "Collect ORCIDs, five key papers and a 500-character background from each PI",
+      "owner": "Unassigned",
+      "status": "Not started",
+      "waitingOn": [
+        "copi-confirm"
+      ],
+      "due": "2027-01-18",
+      "deadline": "Before submission",
+      "nextAction": "Ask each PI, with the character limit stated",
+      "lastResponse": "Not recorded",
+      "source": "ESRF hub project description template",
+      "note": "Five hundred characters is about eighty words, so it has to be drafted rather than lifted from a CV. The five papers may be from the proposers or from the literature, so they do not all have to be the PI own work.",
       "showNext": true
     }
   ]
